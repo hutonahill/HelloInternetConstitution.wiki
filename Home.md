@@ -5,7 +5,7 @@ ideally these points are not in contention.
 
 # Article 1
 defines the basic structure of the government.
-
+<be>
 # Article 2
 defines the rules and powers of the Reddit Congress
 ## Section 1
