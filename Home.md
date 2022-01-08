@@ -25,6 +25,8 @@ Establishes a method by which a Congressman can be removed from the Reddit Congr
 ## Section 7
 Defines how to fill an empty seat between elections
 
+<br>
+
 # Article 3
 Defines the Arbiters, the judges of the government
 ## Section 1
@@ -38,8 +40,12 @@ Defines how to remove an Arbiter
 ## Section 5
 Establishes how to fill an empty Arbiter seat between appointments.
 
+<br>
+
 # Article 4
 Establishes a Census to obtain a record of Tim membership
+
+<br>
 
 # Article 5
 defines how to amend the constitution
@@ -48,11 +54,17 @@ Defines that all powers granted are explicit in an effort to prevent confusion i
 ## Section 2
 sets the process by which the constitution can be amended.
 
+<br>
+
 # Article 6
 establishes that Grey and Brady still own Hello Internet and the community and this government rules at their leisure.
 
+<br>
+
 # Article 7
 establishes the process by which the first government is established.
+
+<br>
 
 # Article 8
 A bill of rights, limiting the government to protect the people.
